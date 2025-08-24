@@ -1,0 +1,7 @@
+
+req.query
+req.params its read => /:id
+middleware
+cors-inbuild middileware app.use(cors);
+
+custom middleware
